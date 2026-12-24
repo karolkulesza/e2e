@@ -19,6 +19,7 @@ final class LoginController: UIViewController {
     stack.spacing = 24
     stack.frame = CGRect(x: 40, y: 140, width: 300, height: 260)
     view.addSubview(stack)
+    if CommandLine.arguments.contains("--sign-in") { signIn() }
     show()
   }
 
